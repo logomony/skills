@@ -18,14 +18,15 @@ Yeni skill'ler bu depoya eklenir. Takip etmek için sağ üstteki ⭐ ya da **Wa
 
 1. Bu sayfada **Code → Download ZIP** ile depoyu indirin, açın.
 2. Kullanmak istediğiniz skill klasörünü (ör. `dogal-turkce`) tek başına zip yapın. Zip'in içinde klasörün kendisi olmalı.
-3. claude.ai'de **Ayarlar → Özellikler (Capabilities)** bölümünde skill yükleme alanından zip'i yükleyin.
+3. Zip'i sol menüdeki **Plugins** bölümünden **Add → Upload plugin** ile yükleyin. Menünüzde hâlâ **Customize** yazıyorsa yol **Customize → Skills → + → Create skill → Upload a skill**.
 
-Skill'ler Pro, Max, Team ve Enterprise planlarda, kod çalıştırma açıkken kullanılabilir.
+Skill'ler ücretsiz plan dahil bütün planlarda, kod çalıştırma ve dosya oluşturma özelliği açıkken kullanılabilir.
 
 ### Claude Code
 
 ```bash
 git clone https://github.com/logomony/skills.git
+mkdir -p ~/.claude/skills
 cp -r skills/dogal-turkce ~/.claude/skills/
 ```
 
